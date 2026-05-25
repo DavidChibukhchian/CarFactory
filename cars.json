@@ -1,0 +1,23 @@
+{
+	"Tesla": {
+		"brand": "Tesla",
+		"engineType": "electric car",
+		"transmissionType": "automatic transmission",
+		"seatsCount": 5,
+		"onboardSystem": "Android on board"
+	},
+	"BMW": {
+		"brand": "BMW",
+		"engineType": "mechanical car",
+		"transmissionType": "automatic transmission",
+		"seatsCount": 5,
+		"onboardSystem": "sport onboard system"
+	},
+	"Toyota": {
+		"brand": "Toyota",
+		"engineType": "mechanical car",
+		"transmissionType": "automatic transmission",
+		"seatsCount": 5,
+		"onboardSystem": "reliable onboard computer"
+	}
+}
