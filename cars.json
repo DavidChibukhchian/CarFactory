@@ -8,15 +8,15 @@
 	},
 	"BMW": {
 		"brand": "BMW",
-		"engineType": "mechanical car",
+		"engineType": "gas car",
 		"transmissionType": "automatic transmission",
 		"seatsCount": 5,
 		"onboardSystem": "sport onboard system"
 	},
 	"Toyota": {
 		"brand": "Toyota",
-		"engineType": "mechanical car",
-		"transmissionType": "automatic transmission",
+		"engineType": "gas car",
+		"transmissionType": "manual transmission",
 		"seatsCount": 5,
 		"onboardSystem": "reliable onboard computer"
 	}

@@ -88,6 +88,6 @@ public class ToyotaCar : ACar, IGas, IAutomaticTransmission
 
 	public string ChangeGearAutomatically()
 	{
-		return "Toyota changes gears automatically";
+		return "Toyota changes gears manually";
 	}
 }
